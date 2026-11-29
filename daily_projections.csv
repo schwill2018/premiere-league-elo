@@ -1,2 +1,1 @@
 as_of_date,season,week,game_id,gameday,gametime,away_team,home_team,away_rank,home_rank,away_elo,home_elo,p_away,p_home,elo_home_margin,model_home_spread
-2026-11-28,2026,12,2026_Ipswich_Aston Villa,2026-11-28,17:30,Aston Villa,Ipswich,8,20,1137.467281877835,929.6723983950667,0.6946593250219801,0.3053406749780198,-0.5986949133393866,0.5
