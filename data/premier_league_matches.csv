@@ -8858,7 +8858,7 @@ gameday,gametime,season,home_team,away_team,home_score,away_score,location,game_
 2026-11-29,14:05,2026,Crystal Palace,Hull,2.0,3.0,Home,PL,12,2026_Crystal Palace_Hull,True
 2026-11-29,14:05,2026,Fulham,Bournemouth,1.0,2.0,Home,PL,12,2026_Fulham_Bournemouth,True
 2026-11-29,14:05,2026,Sunderland,Tottenham,0.0,2.0,Home,PL,12,2026_Sunderland_Tottenham,True
-2026-11-29,16:30,2026,Arsenal,Man City,,,Home,PL,12,2026_Arsenal_Man City,False
+2026-11-29,16:30,2026,Arsenal,Man City,2.0,2.0,Home,PL,12,2026_Arsenal_Man City,True
 2026-12-01,20:00,2026,Coventry,Ipswich,,,Home,PL,13,2026_Coventry_Ipswich,False
 2026-12-02,19:30,2026,Chelsea,Crystal Palace,,,Home,PL,13,2026_Chelsea_Crystal Palace,False
 2026-12-02,19:30,2026,Hull,Nott'm Forest,,,Home,PL,13,2026_Hull_Nott'm Forest,False
