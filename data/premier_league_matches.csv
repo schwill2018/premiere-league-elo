@@ -8860,14 +8860,14 @@ gameday,gametime,season,home_team,away_team,home_score,away_score,location,game_
 2026-11-29,14:05,2026,Sunderland,Tottenham,0.0,2.0,Home,PL,12,2026_Sunderland_Tottenham,True
 2026-11-29,16:30,2026,Arsenal,Man City,2.0,2.0,Home,PL,12,2026_Arsenal_Man City,True
 2026-12-01,20:00,2026,Coventry,Ipswich,2.0,0.0,Home,PL,13,2026_Coventry_Ipswich,True
-2026-12-02,19:30,2026,Chelsea,Crystal Palace,,,Home,PL,13,2026_Chelsea_Crystal Palace,False
-2026-12-02,19:30,2026,Hull,Nott'm Forest,,,Home,PL,13,2026_Hull_Nott'm Forest,False
-2026-12-02,19:30,2026,Liverpool,Sunderland,,,Home,PL,13,2026_Liverpool_Sunderland,False
-2026-12-02,19:30,2026,Man City,Leeds,,,Home,PL,13,2026_Man City_Leeds,False
-2026-12-02,20:15,2026,Aston Villa,Everton,,,Home,PL,13,2026_Aston Villa_Everton,False
-2026-12-02,20:15,2026,Bournemouth,Brighton,,,Home,PL,13,2026_Bournemouth_Brighton,False
-2026-12-02,20:15,2026,Brentford,Arsenal,,,Home,PL,13,2026_Brentford_Arsenal,False
-2026-12-02,20:15,2026,Newcastle,Man United,,,Home,PL,13,2026_Newcastle_Man United,False
+2026-12-02,19:30,2026,Chelsea,Crystal Palace,2.0,1.0,Home,PL,13,2026_Chelsea_Crystal Palace,True
+2026-12-02,19:30,2026,Hull,Nott'm Forest,1.0,1.0,Home,PL,13,2026_Hull_Nott'm Forest,True
+2026-12-02,19:30,2026,Liverpool,Sunderland,2.0,1.0,Home,PL,13,2026_Liverpool_Sunderland,True
+2026-12-02,19:30,2026,Man City,Leeds,2.0,0.0,Home,PL,13,2026_Man City_Leeds,True
+2026-12-02,20:15,2026,Aston Villa,Everton,2.0,1.0,Home,PL,13,2026_Aston Villa_Everton,True
+2026-12-02,20:15,2026,Bournemouth,Brighton,0.0,0.0,Home,PL,13,2026_Bournemouth_Brighton,True
+2026-12-02,20:15,2026,Brentford,Arsenal,1.0,1.0,Home,PL,13,2026_Brentford_Arsenal,True
+2026-12-02,20:15,2026,Newcastle,Man United,2.0,1.0,Home,PL,13,2026_Newcastle_Man United,True
 2026-12-03,20:00,2026,Tottenham,Fulham,,,Home,PL,13,2026_Tottenham_Fulham,False
 2026-12-05,12:30,2026,Chelsea,Liverpool,,,Home,PL,14,2026_Chelsea_Liverpool,False
 2026-12-05,15:00,2026,Aston Villa,Crystal Palace,,,Home,PL,14,2026_Aston Villa_Crystal Palace,False
