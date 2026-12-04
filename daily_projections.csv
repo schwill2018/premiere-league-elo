@@ -1,2 +1,1 @@
 as_of_date,season,week,game_id,gameday,gametime,away_team,home_team,away_rank,home_rank,away_elo,home_elo,p_away,p_home,elo_home_margin,model_home_spread
-2026-12-03,2026,13,2026_Tottenham_Fulham,2026-12-03,20:00,Fulham,Tottenham,14,11,1069.4175569971271,1086.2073404711232,0.384422216730659,0.615577783269341,0.34291934090846043,-0.5

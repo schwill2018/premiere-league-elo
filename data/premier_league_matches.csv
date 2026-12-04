@@ -8868,7 +8868,7 @@ gameday,gametime,season,home_team,away_team,home_score,away_score,location,game_
 2026-12-02,20:15,2026,Bournemouth,Brighton,0.0,0.0,Home,PL,13,2026_Bournemouth_Brighton,True
 2026-12-02,20:15,2026,Brentford,Arsenal,1.0,1.0,Home,PL,13,2026_Brentford_Arsenal,True
 2026-12-02,20:15,2026,Newcastle,Man United,2.0,1.0,Home,PL,13,2026_Newcastle_Man United,True
-2026-12-03,20:00,2026,Tottenham,Fulham,,,Home,PL,13,2026_Tottenham_Fulham,False
+2026-12-03,20:00,2026,Tottenham,Fulham,1.0,1.0,Home,PL,13,2026_Tottenham_Fulham,True
 2026-12-05,12:30,2026,Chelsea,Liverpool,,,Home,PL,14,2026_Chelsea_Liverpool,False
 2026-12-05,15:00,2026,Aston Villa,Crystal Palace,,,Home,PL,14,2026_Aston Villa_Crystal Palace,False
 2026-12-05,15:00,2026,Bournemouth,Hull,,,Home,PL,14,2026_Bournemouth_Hull,False
