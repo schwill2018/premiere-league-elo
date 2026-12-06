@@ -1,3 +1,1 @@
 as_of_date,season,week,game_id,gameday,gametime,away_team,home_team,away_rank,home_rank,away_elo,home_elo,p_away,p_home,elo_home_margin,model_home_spread
-2026-12-05,2026,14,2026_Nott'm Forest_Brighton,2026-12-05,17:30,Brighton,Nott'm Forest,6,11,1184.337596053052,1095.4849223693082,0.5342729274420784,0.46572707255792156,-0.10000690539955533,0.0
-2026-12-05,2026,14,2026_Brentford_Man City,2026-12-05,20:00,Man City,Brentford,2,4,1284.1297355347224,1189.8565169841577,0.5420281434538459,0.45797185654615413,-0.12273357851375809,0.0

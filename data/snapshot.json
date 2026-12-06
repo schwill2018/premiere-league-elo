@@ -1,10 +1,10 @@
 {
-  "downloaded_at": "2026-12-05T16:48:14.752860+00:00",
+  "downloaded_at": "2026-12-06T16:48:04.431984+00:00",
   "source": "https://fantasy.premierleague.com/api/fixtures/",
   "historical_source": "https://www.football-data.co.uk/englandm.php",
   "fixtures_source": "https://fantasy.premierleague.com/api/fixtures/",
-  "latest_result_date": "2026-12-05",
-  "completed_matches": 8871,
+  "latest_result_date": "2026-12-06",
+  "completed_matches": 8879,
   "season_counts": {
     "2003": 380,
     "2004": 380,
@@ -29,6 +29,6 @@
     "2023": 380,
     "2024": 380,
     "2025": 380,
-    "2026": 131
+    "2026": 139
   }
 }
