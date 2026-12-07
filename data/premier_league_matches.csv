@@ -8878,7 +8878,7 @@ gameday,gametime,season,home_team,away_team,home_score,away_score,location,game_
 2026-12-05,20:00,2026,Brentford,Man City,1.0,1.0,Home,PL,14,2026_Brentford_Man City,True
 2026-12-06,14:00,2026,Everton,Fulham,2.0,2.0,Home,PL,14,2026_Everton_Fulham,True
 2026-12-06,14:00,2026,Newcastle,Sunderland,0.0,1.0,Home,PL,14,2026_Newcastle_Sunderland,True
-2026-12-06,16:30,2026,Tottenham,Arsenal,,,Home,PL,14,2026_Tottenham_Arsenal,False
+2026-12-06,16:30,2026,Tottenham,Arsenal,1.0,1.0,Home,PL,14,2026_Tottenham_Arsenal,True
 2026-12-12,15:00,2026,Fulham,Brentford,,,Home,PL,15,2026_Fulham_Brentford,False
 2026-12-12,15:00,2026,Ipswich,Newcastle,,,Home,PL,15,2026_Ipswich_Newcastle,False
 2026-12-12,15:00,2026,Liverpool,Leeds,,,Home,PL,15,2026_Liverpool_Leeds,False
