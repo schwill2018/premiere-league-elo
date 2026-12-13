@@ -5224,3 +5224,7 @@ season,week,game_id,gameday,away_team,home_team,p_home,home_score,away_score,eva
 2026,14,2026_Newcastle_Sunderland,2026-12-06,Sunderland,Newcastle,0.7293318244730889,0.0,1.0,deployed,0
 2026,15,2026_Fulham_Brentford,2026-12-12,Brentford,Fulham,0.4272372242182166,0.0,2.0,deployed,0
 2026,15,2026_Ipswich_Newcastle,2026-12-12,Newcastle,Ipswich,0.3532590325552413,0.0,3.0,deployed,0
+2026,15,2026_Arsenal_Bournemouth,2026-12-13,Bournemouth,Arsenal,0.7770785452517717,4.0,1.0,deployed,1
+2026,15,2026_Brighton_Everton,2026-12-13,Everton,Brighton,0.7353084117937292,2.0,1.0,deployed,1
+2026,15,2026_Coventry_Aston Villa,2026-12-13,Aston Villa,Coventry,0.3881209522060115,0.0,6.0,deployed,0
+2026,15,2026_Crystal Palace_Man United,2026-12-13,Man United,Crystal Palace,0.43797629040339875,2.0,1.0,deployed,1

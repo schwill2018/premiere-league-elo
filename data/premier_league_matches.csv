@@ -8883,11 +8883,11 @@ gameday,gametime,season,home_team,away_team,home_score,away_score,location,game_
 2026-12-12,15:00,2026,Ipswich,Newcastle,0.0,3.0,Home,PL,15,2026_Ipswich_Newcastle,True
 2026-12-12,15:00,2026,Liverpool,Leeds,0.0,0.0,Home,PL,15,2026_Liverpool_Leeds,True
 2026-12-12,17:30,2026,Man City,Chelsea,3.0,3.0,Home,PL,15,2026_Man City_Chelsea,True
-2026-12-13,14:00,2026,Arsenal,Bournemouth,,,Home,PL,15,2026_Arsenal_Bournemouth,False
-2026-12-13,14:00,2026,Brighton,Everton,,,Home,PL,15,2026_Brighton_Everton,False
-2026-12-13,14:00,2026,Sunderland,Nott'm Forest,,,Home,PL,15,2026_Sunderland_Nott'm Forest,False
-2026-12-13,16:30,2026,Coventry,Aston Villa,,,Home,PL,15,2026_Coventry_Aston Villa,False
-2026-12-13,19:00,2026,Crystal Palace,Man United,,,Home,PL,15,2026_Crystal Palace_Man United,False
+2026-12-13,14:00,2026,Arsenal,Bournemouth,4.0,1.0,Home,PL,15,2026_Arsenal_Bournemouth,True
+2026-12-13,14:00,2026,Brighton,Everton,2.0,1.0,Home,PL,15,2026_Brighton_Everton,True
+2026-12-13,14:00,2026,Sunderland,Nott'm Forest,2.0,2.0,Home,PL,15,2026_Sunderland_Nott'm Forest,True
+2026-12-13,16:30,2026,Coventry,Aston Villa,0.0,6.0,Home,PL,15,2026_Coventry_Aston Villa,True
+2026-12-13,19:00,2026,Crystal Palace,Man United,2.0,1.0,Home,PL,15,2026_Crystal Palace_Man United,True
 2026-12-14,20:00,2026,Hull,Tottenham,,,Home,PL,15,2026_Hull_Tottenham,False
 2026-12-19,12:30,2026,Brentford,Newcastle,,,Home,PL,16,2026_Brentford_Newcastle,False
 2026-12-19,15:00,2026,Bournemouth,Coventry,,,Home,PL,16,2026_Bournemouth_Coventry,False
