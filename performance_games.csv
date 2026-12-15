@@ -5228,3 +5228,4 @@ season,week,game_id,gameday,away_team,home_team,p_home,home_score,away_score,eva
 2026,15,2026_Brighton_Everton,2026-12-13,Everton,Brighton,0.7353084117937292,2.0,1.0,deployed,1
 2026,15,2026_Coventry_Aston Villa,2026-12-13,Aston Villa,Coventry,0.3881209522060115,0.0,6.0,deployed,0
 2026,15,2026_Crystal Palace_Man United,2026-12-13,Man United,Crystal Palace,0.43797629040339875,2.0,1.0,deployed,1
+2026,15,2026_Hull_Tottenham,2026-12-14,Tottenham,Hull,0.5533169407598071,2.0,0.0,deployed,1
