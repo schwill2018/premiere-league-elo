@@ -1,5 +1,5 @@
 {
-  "downloaded_at": "2026-12-15T04:27:47.367097+00:00",
+  "downloaded_at": "2026-12-16T03:27:24.011743+00:00",
   "source": "https://fantasy.premierleague.com/api/fixtures/",
   "historical_source": "https://www.football-data.co.uk/englandm.php",
   "fixtures_source": "https://fantasy.premierleague.com/api/fixtures/",
@@ -31,7 +31,7 @@
     "2025": 380,
     "2026": 150
   },
-  "generated_at": "2026-12-15T04:27:47.367097+00:00",
+  "generated_at": "2026-12-16T03:27:24.011743+00:00",
   "offline": false,
   "current_season": 2026,
   "metrics": {
