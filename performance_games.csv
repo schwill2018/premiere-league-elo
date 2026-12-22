@@ -5236,3 +5236,4 @@ season,week,game_id,gameday,away_team,home_team,p_home,home_score,away_score,eva
 2026,16,2026_Brighton_Ipswich,2026-12-20,Ipswich,Brighton,0.8838240474110426,4.0,0.0,deployed,1
 2026,16,2026_Nott'm Forest_Everton,2026-12-20,Everton,Nott'm Forest,0.6350090238799657,2.0,1.0,deployed,1
 2026,16,2026_Arsenal_Man United,2026-12-20,Man United,Arsenal,0.8706046197439467,3.0,2.0,deployed,1
+2026,16,2026_Chelsea_Aston Villa,2026-12-21,Aston Villa,Chelsea,0.53482903658135,0.0,2.0,deployed,0
