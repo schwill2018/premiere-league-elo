@@ -8969,46 +8969,46 @@ gameday,gametime,season,home_team,away_team,home_score,away_score,location,game_
 2027-01-31,14:00,2026,Tottenham,Sunderland,,,Home,PL,23,2026_Tottenham_Sunderland,False
 2027-01-31,16:30,2026,Man City,Arsenal,,,Home,PL,23,2026_Man City_Arsenal,False
 2027-02-01,20:00,2026,Brentford,Man United,,,Home,PL,23,2026_Brentford_Man United,False
-2027-02-06,15:00,2026,Arsenal,Liverpool,,,Home,PL,24,2026_Arsenal_Liverpool,False
+2027-02-05,20:00,2026,Leeds,Bournemouth,,,Home,PL,24,2026_Leeds_Bournemouth,False
+2027-02-06,12:30,2026,Ipswich,Tottenham,,,Home,PL,24,2026_Ipswich_Tottenham,False
 2027-02-06,15:00,2026,Brighton,Hull,,,Home,PL,24,2026_Brighton_Hull,False
 2027-02-06,15:00,2026,Crystal Palace,Coventry,,,Home,PL,24,2026_Crystal Palace_Coventry,False
-2027-02-06,15:00,2026,Everton,Newcastle,,,Home,PL,24,2026_Everton_Newcastle,False
-2027-02-06,15:00,2026,Fulham,Man City,,,Home,PL,24,2026_Fulham_Man City,False
-2027-02-06,15:00,2026,Ipswich,Tottenham,,,Home,PL,24,2026_Ipswich_Tottenham,False
-2027-02-06,15:00,2026,Leeds,Bournemouth,,,Home,PL,24,2026_Leeds_Bournemouth,False
-2027-02-06,15:00,2026,Man United,Chelsea,,,Home,PL,24,2026_Man United_Chelsea,False
 2027-02-06,15:00,2026,Nott'm Forest,Brentford,,,Home,PL,24,2026_Nott'm Forest_Brentford,False
 2027-02-06,15:00,2026,Sunderland,Aston Villa,,,Home,PL,24,2026_Sunderland_Aston Villa,False
-2027-02-10,20:00,2026,Aston Villa,Bournemouth,,,Home,PL,25,2026_Aston Villa_Bournemouth,False
-2027-02-10,20:00,2026,Coventry,Liverpool,,,Home,PL,25,2026_Coventry_Liverpool,False
-2027-02-10,20:00,2026,Crystal Palace,Brentford,,,Home,PL,25,2026_Crystal Palace_Brentford,False
-2027-02-10,20:00,2026,Everton,Leeds,,,Home,PL,25,2026_Everton_Leeds,False
-2027-02-10,20:00,2026,Fulham,Nott'm Forest,,,Home,PL,25,2026_Fulham_Nott'm Forest,False
-2027-02-10,20:00,2026,Hull,Sunderland,,,Home,PL,25,2026_Hull_Sunderland,False
-2027-02-10,20:00,2026,Ipswich,Arsenal,,,Home,PL,25,2026_Ipswich_Arsenal,False
-2027-02-10,20:00,2026,Man United,Brighton,,,Home,PL,25,2026_Man United_Brighton,False
-2027-02-10,20:00,2026,Newcastle,Chelsea,,,Home,PL,25,2026_Newcastle_Chelsea,False
-2027-02-10,20:00,2026,Tottenham,Man City,,,Home,PL,25,2026_Tottenham_Man City,False
-2027-02-20,15:00,2026,Arsenal,Fulham,,,Home,PL,26,2026_Arsenal_Fulham,False
+2027-02-06,17:30,2026,Man United,Chelsea,,,Home,PL,24,2026_Man United_Chelsea,False
+2027-02-07,14:00,2026,Everton,Newcastle,,,Home,PL,24,2026_Everton_Newcastle,False
+2027-02-07,14:00,2026,Fulham,Man City,,,Home,PL,24,2026_Fulham_Man City,False
+2027-02-07,16:30,2026,Arsenal,Liverpool,,,Home,PL,24,2026_Arsenal_Liverpool,False
+2027-02-09,19:30,2026,Aston Villa,Bournemouth,,,Home,PL,25,2026_Aston Villa_Bournemouth,False
+2027-02-09,19:30,2026,Crystal Palace,Brentford,,,Home,PL,25,2026_Crystal Palace_Brentford,False
+2027-02-09,19:30,2026,Hull,Sunderland,,,Home,PL,25,2026_Hull_Sunderland,False
+2027-02-09,20:15,2026,Man United,Brighton,,,Home,PL,25,2026_Man United_Brighton,False
+2027-02-10,19:30,2026,Coventry,Liverpool,,,Home,PL,25,2026_Coventry_Liverpool,False
+2027-02-10,19:30,2026,Everton,Leeds,,,Home,PL,25,2026_Everton_Leeds,False
+2027-02-10,19:30,2026,Fulham,Nott'm Forest,,,Home,PL,25,2026_Fulham_Nott'm Forest,False
+2027-02-10,19:30,2026,Newcastle,Chelsea,,,Home,PL,25,2026_Newcastle_Chelsea,False
+2027-02-10,20:15,2026,Tottenham,Man City,,,Home,PL,25,2026_Tottenham_Man City,False
+2027-02-11,20:00,2026,Ipswich,Arsenal,,,Home,PL,25,2026_Ipswich_Arsenal,False
+2027-02-20,12:30,2026,Arsenal,Fulham,,,Home,PL,26,2026_Arsenal_Fulham,False
 2027-02-20,15:00,2026,Bournemouth,Crystal Palace,,,Home,PL,26,2026_Bournemouth_Crystal Palace,False
 2027-02-20,15:00,2026,Brentford,Coventry,,,Home,PL,26,2026_Brentford_Coventry,False
-2027-02-20,15:00,2026,Brighton,Tottenham,,,Home,PL,26,2026_Brighton_Tottenham,False
 2027-02-20,15:00,2026,Chelsea,Ipswich,,,Home,PL,26,2026_Chelsea_Ipswich,False
 2027-02-20,15:00,2026,Leeds,Aston Villa,,,Home,PL,26,2026_Leeds_Aston Villa,False
-2027-02-20,15:00,2026,Liverpool,Hull,,,Home,PL,26,2026_Liverpool_Hull,False
-2027-02-20,15:00,2026,Man City,Newcastle,,,Home,PL,26,2026_Man City_Newcastle,False
-2027-02-20,15:00,2026,Nott'm Forest,Man United,,,Home,PL,26,2026_Nott'm Forest_Man United,False
 2027-02-20,15:00,2026,Sunderland,Everton,,,Home,PL,26,2026_Sunderland_Everton,False
-2027-02-27,15:00,2026,Aston Villa,Chelsea,,,Home,PL,27,2026_Aston Villa_Chelsea,False
+2027-02-20,17:30,2026,Man City,Newcastle,,,Home,PL,26,2026_Man City_Newcastle,False
+2027-02-21,14:00,2026,Liverpool,Hull,,,Home,PL,26,2026_Liverpool_Hull,False
+2027-02-21,16:30,2026,Nott'm Forest,Man United,,,Home,PL,26,2026_Nott'm Forest_Man United,False
+2027-02-22,20:00,2026,Brighton,Tottenham,,,Home,PL,26,2026_Brighton_Tottenham,False
+2027-02-26,20:00,2026,Fulham,Leeds,,,Home,PL,27,2026_Fulham_Leeds,False
+2027-02-27,12:30,2026,Hull,Man City,,,Home,PL,27,2026_Hull_Man City,False
 2027-02-27,15:00,2026,Coventry,Bournemouth,,,Home,PL,27,2026_Coventry_Bournemouth,False
 2027-02-27,15:00,2026,Crystal Palace,Sunderland,,,Home,PL,27,2026_Crystal Palace_Sunderland,False
 2027-02-27,15:00,2026,Everton,Nott'm Forest,,,Home,PL,27,2026_Everton_Nott'm Forest,False
-2027-02-27,15:00,2026,Fulham,Leeds,,,Home,PL,27,2026_Fulham_Leeds,False
-2027-02-27,15:00,2026,Hull,Man City,,,Home,PL,27,2026_Hull_Man City,False
 2027-02-27,15:00,2026,Ipswich,Brighton,,,Home,PL,27,2026_Ipswich_Brighton,False
-2027-02-27,15:00,2026,Man United,Arsenal,,,Home,PL,27,2026_Man United_Arsenal,False
 2027-02-27,15:00,2026,Newcastle,Brentford,,,Home,PL,27,2026_Newcastle_Brentford,False
-2027-02-27,15:00,2026,Tottenham,Liverpool,,,Home,PL,27,2026_Tottenham_Liverpool,False
+2027-02-27,17:30,2026,Tottenham,Liverpool,,,Home,PL,27,2026_Tottenham_Liverpool,False
+2027-02-28,14:00,2026,Aston Villa,Chelsea,,,Home,PL,27,2026_Aston Villa_Chelsea,False
+2027-02-28,16:30,2026,Man United,Arsenal,,,Home,PL,27,2026_Man United_Arsenal,False
 2027-03-03,20:00,2026,Arsenal,Crystal Palace,,,Home,PL,28,2026_Arsenal_Crystal Palace,False
 2027-03-03,20:00,2026,Bournemouth,Tottenham,,,Home,PL,28,2026_Bournemouth_Tottenham,False
 2027-03-03,20:00,2026,Brentford,Ipswich,,,Home,PL,28,2026_Brentford_Ipswich,False
