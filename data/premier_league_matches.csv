@@ -8900,12 +8900,12 @@ gameday,gametime,season,home_team,away_team,home_score,away_score,location,game_
 2026-12-20,16:30,2026,Arsenal,Man United,3.0,2.0,Home,PL,16,2026_Arsenal_Man United,True
 2026-12-21,20:00,2026,Chelsea,Aston Villa,0.0,2.0,Home,PL,16,2026_Chelsea_Aston Villa,True
 2026-12-26,12:30,2026,Aston Villa,Leeds,2.0,0.0,Home,PL,17,2026_Aston Villa_Leeds,True
-2026-12-26,15:00,2026,Everton,Sunderland,,,Home,PL,17,2026_Everton_Sunderland,False
-2026-12-26,15:00,2026,Fulham,Brighton,,,Home,PL,17,2026_Fulham_Brighton,False
-2026-12-26,15:00,2026,Ipswich,Brentford,,,Home,PL,17,2026_Ipswich_Brentford,False
-2026-12-26,15:00,2026,Tottenham,Bournemouth,,,Home,PL,17,2026_Tottenham_Bournemouth,False
-2026-12-26,17:30,2026,Hull,Liverpool,,,Home,PL,17,2026_Hull_Liverpool,False
-2026-12-26,20:00,2026,Newcastle,Man City,,,Home,PL,17,2026_Newcastle_Man City,False
+2026-12-26,15:00,2026,Everton,Sunderland,0.0,2.0,Home,PL,17,2026_Everton_Sunderland,True
+2026-12-26,15:00,2026,Fulham,Brighton,0.0,4.0,Home,PL,17,2026_Fulham_Brighton,True
+2026-12-26,15:00,2026,Ipswich,Brentford,0.0,0.0,Home,PL,17,2026_Ipswich_Brentford,True
+2026-12-26,15:00,2026,Tottenham,Bournemouth,1.0,0.0,Home,PL,17,2026_Tottenham_Bournemouth,True
+2026-12-26,17:30,2026,Hull,Liverpool,1.0,1.0,Home,PL,17,2026_Hull_Liverpool,True
+2026-12-26,20:00,2026,Newcastle,Man City,1.0,2.0,Home,PL,17,2026_Newcastle_Man City,True
 2026-12-27,14:00,2026,Coventry,Chelsea,,,Home,PL,17,2026_Coventry_Chelsea,False
 2026-12-27,16:30,2026,Man United,Nott'm Forest,,,Home,PL,17,2026_Man United_Nott'm Forest,False
 2026-12-27,19:00,2026,Crystal Palace,Arsenal,,,Home,PL,17,2026_Crystal Palace_Arsenal,False
