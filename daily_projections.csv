@@ -1,3 +1,1 @@
 as_of_date,season,week,game_id,gameday,gametime,away_team,home_team,away_rank,home_rank,away_elo,home_elo,p_away,p_home,elo_home_margin,model_home_spread
-2026-12-27,2026,17,2026_Man United_Nott'm Forest,2026-12-27,16:30,Nott'm Forest,Man United,10,14,1104.7845754793514,1061.310398598465,0.4690614269907707,0.5309385730092293,0.09025113850393617,-0.0
-2026-12-27,2026,17,2026_Crystal Palace_Arsenal,2026-12-27,19:00,Arsenal,Crystal Palace,1,18,1332.953980191172,988.689186364642,0.8330747655114142,0.1669252344885858,-1.1708711647143313,1.0
