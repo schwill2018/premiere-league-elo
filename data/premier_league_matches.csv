@@ -8909,9 +8909,9 @@ gameday,gametime,season,home_team,away_team,home_score,away_score,location,game_
 2026-12-27,14:00,2026,Coventry,Chelsea,1.0,3.0,Home,PL,17,2026_Coventry_Chelsea,True
 2026-12-27,16:30,2026,Man United,Nott'm Forest,2.0,0.0,Home,PL,17,2026_Man United_Nott'm Forest,True
 2026-12-27,19:00,2026,Crystal Palace,Arsenal,1.0,1.0,Home,PL,17,2026_Crystal Palace_Arsenal,True
-2026-12-29,19:30,2026,Hull,Leeds,,,Home,PL,18,2026_Hull_Leeds,False
-2026-12-29,19:30,2026,Tottenham,Brighton,,,Home,PL,18,2026_Tottenham_Brighton,False
-2026-12-29,20:15,2026,Everton,Man City,,,Home,PL,18,2026_Everton_Man City,False
+2026-12-29,19:30,2026,Hull,Leeds,0.0,5.0,Home,PL,18,2026_Hull_Leeds,True
+2026-12-29,19:30,2026,Tottenham,Brighton,1.0,1.0,Home,PL,18,2026_Tottenham_Brighton,True
+2026-12-29,20:15,2026,Everton,Man City,0.0,0.0,Home,PL,18,2026_Everton_Man City,True
 2026-12-30,19:30,2026,Coventry,Brentford,,,Home,PL,18,2026_Coventry_Brentford,False
 2026-12-30,19:30,2026,Crystal Palace,Bournemouth,,,Home,PL,18,2026_Crystal Palace_Bournemouth,False
 2026-12-30,19:30,2026,Fulham,Arsenal,,,Home,PL,18,2026_Fulham_Arsenal,False

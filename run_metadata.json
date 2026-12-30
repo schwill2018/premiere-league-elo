@@ -1,10 +1,10 @@
 {
-  "downloaded_at": "2026-12-29T16:12:52.647422+00:00",
+  "downloaded_at": "2026-12-30T15:45:24.237741+00:00",
   "source": "https://fantasy.premierleague.com/api/fixtures/",
   "historical_source": "https://www.football-data.co.uk/englandm.php",
   "fixtures_source": "https://fantasy.premierleague.com/api/fixtures/",
-  "latest_result_date": "2026-12-27",
-  "completed_matches": 8910,
+  "latest_result_date": "2026-12-29",
+  "completed_matches": 8913,
   "season_counts": {
     "2003": 380,
     "2004": 380,
@@ -29,18 +29,18 @@
     "2023": 380,
     "2024": 380,
     "2025": 380,
-    "2026": 170
+    "2026": 173
   },
-  "generated_at": "2026-12-29T16:12:52.647422+00:00",
+  "generated_at": "2026-12-30T15:45:24.237741+00:00",
   "offline": false,
   "current_season": 2026,
   "metrics": {
-    "notebook_diagnostic_accuracy": 0.707404608991311,
-    "notebook_diagnostic_logloss": 0.5661294552499541,
-    "notebook_diagnostic_games": 5294,
-    "draws_excluded_from_binary_diagnostic": 1716,
+    "notebook_diagnostic_accuracy": 0.7074598677998112,
+    "notebook_diagnostic_logloss": 0.5661500780165838,
+    "notebook_diagnostic_games": 5295,
+    "draws_excluded_from_binary_diagnostic": 1718,
     "production_margin_slope": 0.7283451363667883,
-    "deployed_scored_games": 71
+    "deployed_scored_games": 72
   },
   "prediction_meaning": "Expected result score: win=1, draw=0.5, loss=0; not three-way win probability"
 }
