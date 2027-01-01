@@ -1,1 +1,2 @@
 as_of_date,season,week,game_id,gameday,gametime,away_team,home_team,away_rank,home_rank,away_elo,home_elo,p_away,p_home,elo_home_margin,model_home_spread
+2027-01-01,2026,19,2026_Leeds_Everton,2027-01-01,20:00,Everton,Leeds,15,5,1035.7036641198058,1180.2019343242494,0.23041506963438085,0.7695849303656191,0.8783616447989642,-1.0
