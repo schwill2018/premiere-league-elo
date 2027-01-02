@@ -5251,3 +5251,5 @@ season,week,game_id,gameday,away_team,home_team,p_home,home_score,away_score,eva
 2026,18,2026_Man United_Sunderland,2026-12-30,Sunderland,Man United,0.6382185289896816,2.0,0.0,deployed,1
 2026,18,2026_Aston Villa_Liverpool,2026-12-30,Liverpool,Aston Villa,0.6018955559088264,2.0,5.0,deployed,0
 2026,18,2026_Ipswich_Chelsea,2026-12-30,Chelsea,Ipswich,0.3045930038898402,0.0,4.0,deployed,0
+2026,19,2026_Leeds_Everton,2027-01-01,Everton,Leeds,0.7695849303656191,3.0,1.0,deployed,1
+2026,19,2026_Brighton_Man United,2027-01-02,Man United,Brighton,0.7437090362011558,4.0,2.0,deployed,1
